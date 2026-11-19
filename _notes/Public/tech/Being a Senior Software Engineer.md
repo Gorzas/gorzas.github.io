@@ -3,7 +3,7 @@ title: Being a Senior Software Engineer
 feed: show
 tags: webdev
 date: 30-10-2024
-updated: 04-06-2026
+updated: 19-11-2026
 type: essay
 growth: seedlings
 ---
@@ -44,3 +44,4 @@ growth: seedlings
 - [How to ship at big tech companies](https://www.seangoedecke.com/how-to-ship/)
 - [Cognitive load is what matters](https://minds.md/zakirullin/cognitive)
 - [On becoming competitive when joining a new company](https://ludwigabap.bearblog.dev/on-becoming-competitive-when-joining-a-new-company/)
+- [Get your work recognized: write a brag document](https://jvns.ca/blog/brag-documents/)
