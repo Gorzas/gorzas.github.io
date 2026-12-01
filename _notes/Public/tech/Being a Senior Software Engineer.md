@@ -3,7 +3,7 @@ title: Being a Senior Software Engineer
 feed: show
 tags: webdev
 date: 30-10-2024
-updated: 19-11-2026
+updated: 01-12-2026
 type: essay
 growth: seedlings
 ---
@@ -36,6 +36,7 @@ growth: seedlings
 - [Patterns of Enterprise Application Architecture - Martin Fowler](https://martinfowler.com/books/eaa.html)
 - [Relevant books](https://www.writethedocs.org/books/)
 - [Docs for Developers - Jared Bhatti](https://www.apress.com/us/book/9781484272169)
+- [The Effective Software Engineer - Addy Osmani](https://www.oreilly.com/library/view/the-effective-software/9798341638167/)
 
 ## References
 
